@@ -50,4 +50,13 @@ A positive market does not mean every IPO gains. Check each issue before applyin
 Power BI, DAX, Power Query [keep only what you used]
  
 *Learning project, not investment advice.*
+
+<img width="1204" height="708" alt="1" src="https://github.com/user-attachments/assets/ccc01c34-37ab-475d-a241-e327706c042a" />
+
+<img width="1209" height="708" alt="2" src="https://github.com/user-attachments/assets/6a105d41-7c7c-4e06-a6e7-63d4773a66c4" />
+
+<img width="1397" height="778" alt="3" src="https://github.com/user-attachments/assets/55098c6a-b445-4ca1-af73-cb5aa9bd5851" />
+
+<img width="1052" height="839" alt="4" src="https://github.com/user-attachments/assets/f83b8032-3da2-4bf9-b959-88a2d0a114d8" />
+
  
